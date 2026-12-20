@@ -21,7 +21,7 @@ Statische Website (HTML/CSS/JS, ohne Build-Schritt) nach den Vorgaben in [`DESIG
 - [x] Schriften lokal eingebunden (keine Daten an Google Fonts)
 - [x] Domain-Angaben (canonical, Sitemap, robots.txt, Vorschaubild), 404- und Danke-Seite
 - [x] Hosting und Formulardienst: Cloudflare und FormSubmit (siehe unten)
-- [ ] Datenschutzerklärung: Formular-Anbieter ergänzen, rechtlich prüfen lassen, dann Hinweis «Entwurf» entfernen
+- [ ] Datenschutzerklärung: Formular-Anbieter (FormSubmit) ist ergänzt; rechtlich prüfen lassen, dann Hinweis «Entwurf» entfernen
 - [ ] Originalfotos in voller Auflösung nachliefern (schärferes Hero-Bild)
 - [ ] Eigene Hüllwerk-Projekte fotografieren und Referenzen schrittweise ersetzen; Vorher-Nachher-Paar vom gleichen Standort
 
