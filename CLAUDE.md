@@ -28,4 +28,4 @@ Aussehen, Farben, Schriften, Bilder und Tonalität stehen in `DESIGN.md`. Sie gi
 ## Inhalte und Rechtliches
 
 - Erfinde keine Fakten über die Firma: keine Preise, Referenzen, Kundenstimmen, Zertifikate oder Zahlen, die nicht schon auf der Website oder in diesen Dateien stehen. Frag nach, wenn ein Text sie braucht.
-- `impressum.html` und `datenschutz.html` sind Entwürfe. Du kannst sie nachführen, zum Beispiel wenn ein neuer Dienst dazukommt. Sag dabei jedes Mal, dass eine Fachperson sie rechtlich prüfen muss, bevor der Hinweis «Entwurf» entfernt wird.
+- `datenschutz.html` ist ein Entwurf. Du kannst sie und `impressum.html` nachführen, zum Beispiel wenn ein neuer Dienst dazukommt. Sag dabei jedes Mal, dass eine Fachperson rechtliche Texte prüfen muss, und entferne den Hinweis «Entwurf» erst, wenn der Inhaber das bestätigt.
