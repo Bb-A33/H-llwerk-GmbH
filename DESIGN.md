@@ -48,9 +48,9 @@ Regeln:
 
 | Rolle | Schrift | Stil |
 |---|---|---|
-| Titel (H1–H2) | Geometrische Groteskschrift, z. B. **Montserrat** oder **Outfit** | 700, Grossbuchstaben für H1, leicht enge Laufweite (-0.01em) |
+| Titel (H1–H2) | **Montserrat** (lokal in `assets/fonts/`) | 700, Grossbuchstaben für H1, leicht enge Laufweite (-0.01em) |
 | Untertitel / Labels | Gleiche Familie | 500, Grossbuchstaben, weit gesperrt (+0.18em), klein (12–14 px) – wie «FASSADEN · DÄMMUNG · OBERFLÄCHEN» |
-| Fliesstext | **Inter** oder **Manrope** | 400, 17–18 px, Zeilenhöhe 1.6 |
+| Fliesstext | **Inter** (lokal in `assets/fonts/`) | 400, 17–18 px, Zeilenhöhe 1.6 |
 
 Skala (Desktop / Mobil):
 - H1: 56 / 32 px
