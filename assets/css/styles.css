@@ -308,6 +308,7 @@ h3 { font-size: 20px; margin-bottom: var(--s-2); }
 .stage .photo { aspect-ratio: 4 / 5; }
 .stage figcaption { padding-top: 12px; font-size: 15px; color: var(--color-ink-soft); }
 .stage figcaption .label { margin-bottom: 4px; }
+.stages__note { margin-top: var(--s-5); font-size: 15px; color: var(--color-ink-soft); }
 
 .split { display: grid; gap: var(--s-6); align-items: center; }
 
