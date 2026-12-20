@@ -33,6 +33,6 @@ Live unter https://huellwerk.com (Cloudflare Workers, statische Dateien). Netlif
 - Sicherheits- und Cache-Header: `_headers`
 - Formular: FormSubmit (`action` in `index.html`), Weiterleitung auf `danke.html`. Die erste Anfrage löst eine Bestätigungs-Mail an info@huellwerk.com aus, die einmal bestätigt werden muss.
 - Domain registriert bei Squarespace, Nameserver bei Cloudflare (kanye/sierra.ns.cloudflare.com). DNS wird bei Cloudflare verwaltet. MX-, SPF- und Google-Einträge nie ändern.
-- `_redirects`: www.huellwerk.com → huellwerk.com
+- www.huellwerk.com → huellwerk.com: als Weiterleitungsregel im Cloudflare-Dashboard (Rules → Redirect Rules), nicht als `_redirects`-Datei. Cloudflare Workers erlaubt dort nur Pfade wie `/alt`, keine ganzen Adressen, und bricht sonst die Veröffentlichung ab.
 
 Lokal testen: `python3 -m http.server` im Projektordner.
