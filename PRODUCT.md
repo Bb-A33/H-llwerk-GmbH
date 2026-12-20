@@ -42,7 +42,7 @@ Name, Logo, Farben, Schriften und Tonalität sind in `DESIGN.md` verbindlich fes
 ## Evidence on Hand
 
 - Referenzfotos in `assets/img/projekte/`: Fassaden, die das Team bei einem früheren Arbeitgeber ausgeführt hat, mit dessen Erlaubnis. Sie werden immer als Erfahrung des Teams gekennzeichnet, nie als Hüllwerk-Projekte.
-- Erstes eigenes Projekt seit November 2026: Bürogebäude in Zürich (Innenrenovation: abspitzen, Untergrund mit Tiefgrund spritzen, mehrere tausend m²). Immer neutral beschreiben, ohne Auftraggeber, Bauherrschaft oder Adresse. Fotos: `assets/img/projekte/zuerich-*.webp`.
+- Erstes eigenes Projekt seit November 2026: Bürogebäude in Zürich (Innenrenovation: abspitzen, Flächen grundieren als Vorbereitung für den neuen Weissputz, mehrere tausend m²). Immer neutral beschreiben, ohne Auftraggeber, Bauherrschaft oder Adresse. Fotos: `assets/img/projekte/zuerich-*.webp`.
 - Noch keine Kundenstimmen, Zertifikate, Bewertungen oder konkreten Preise. Diese dürfen nicht erfunden werden.
 - Keine konkreten Zahlen zu Heizkosten-Einsparungen oder Förderbeiträgen. Solche Angaben braucht eine Quelle oder die Bestätigung des Inhabers.
 
